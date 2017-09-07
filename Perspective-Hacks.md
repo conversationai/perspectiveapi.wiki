@@ -7,14 +7,14 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <table>
 <tr valign="top">
 <td width="50%" padding="24">
-<a href="">
+<a href="https://github.com/conversationai/perspective-hacks/blob/master/comment_filter/README.md">
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/filterblur.png"></a>
 <h3>Comment Filter</h3>
 <p>Example of how to empower readers to choose what level of toxicity they want to read on different news sites using a Chrome extension.</p>
 <p><a href="https://github.com/conversationai/perspective-hacks/blob/master/comment_filter/README.md">Code</a></p>
 </td>
 <td width="50%">
-<a href="">
+<a href="https://github.com/conversationai/wikidetox">
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/wikidetox.png"></a>
 <h3>WikiDetox</h3>
 <p>An early prototype of a data visualization that scores talk page edits on wikipedia to help the community identify and revert personal attacks and toxicity on the platform.</p>
@@ -23,14 +23,14 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 </tr>
     <tr valign="top">
 <td width="50%">
-<a href="">
+<a href="https://github.com/conversationai/perspective-hacks/blob/master/toxicity_timeline/README.md">
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/tracker.png"></a>
 <h3>Toxicity Timeline</h3>
 <p>Example of using Perspective in a chrome extension to plot toxicity over time.</p>
 <p><a href="https://github.com/conversationai/perspective-hacks/blob/master/toxicity_timeline/README.md">Code</a></p>
 </td>
 <td width="50%">
-<a href="">
+<a href="https://github.com/conversationai/perspectiveapi-authorship-demo">
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/slider_500.png"></a>
 <h3>Comment Slider</h3>
 <p>Example of sorting a comment stream based on the toxicity score of each comment.</p>
@@ -40,7 +40,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 </tr>
     <tr valign="top">
 <td width="50%">
-<a href="">
+<a href="https://www.perspectiveapi.com/">
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/checker.png"></a>
 <h3>Authorship Feedback</h3>
 <p>Example of providing real time feedback based on scores as someone types.</p>
