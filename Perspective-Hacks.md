@@ -58,7 +58,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/hottopics.png"></a>
 <h3>Hot Topics</h3>
 <p>Chrome extension example of using historical comment data to help identifying topics that may be heated and need extra community involvement to maintain a civil debate</p>
-<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">Code</a>&nbsp; by raisaveuc, gurmukhp, bradleyg
+<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">Code</a>&nbsp;by raisaveuc, gurmukhp, bradleyg
 </td>
 </tr>
 </table>
