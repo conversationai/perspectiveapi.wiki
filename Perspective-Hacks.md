@@ -33,7 +33,9 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <a href="">
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/slider_500.png"></a>
 <h3>Comment Slider</h3>
-<p>Example of sorting a comment stream based on the toxicity score of each comment.</p><a href="https://www.perspectiveapi.com/">Demo</a></p>
+<p>Example of sorting a comment stream based on the toxicity score of each comment.</p>
+<p><a href="https://www.perspectiveapi.com/">Demo</a>&nbsp;
+<a href="https://github.com/conversationai/perspectiveapi-authorship-demo">Code</a></p>
 </td>
 </tr>
     <tr valign="top">
