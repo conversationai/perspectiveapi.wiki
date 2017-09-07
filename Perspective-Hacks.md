@@ -27,7 +27,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/tracker.png"></a>
 <h3>Toxicity Timeline</h3>
 <p>Example of using Perspective in a chrome extension to plot toxicity over time.</p>
-<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/toxicity_timeline/README.md">Code</a>&nbsp;by raisaveuc, gurmukhp, bradleyg</p>
+<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/toxicity_timeline/README.md">Code</a></p>
 </td>
 <td width="50%">
 <a href="">
