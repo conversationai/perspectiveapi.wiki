@@ -42,7 +42,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/checker.png"></a>
 <h3>Authorship Feedback</h3>
 <p>Example of providing real time feedback based on scores as someone types.</p>
-<a>href="https://www.perspectiveapi.com/">Demo</a></p>
+<p><a>href="https://www.perspectiveapi.com/">Demo</a></p>
 </td>
 <td width="50%">
 <a href="">
