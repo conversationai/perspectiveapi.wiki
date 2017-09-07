@@ -8,7 +8,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <tr valign="top">
 <td width="50%" padding="24">
 <a href="">
-<img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/comment%20filter_500.png"></a>
+<img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/filterblur.png"></a>
 <h3>Comment Filter</h3>
 <p>Example of how to empower readers to choose what level of toxicity they want to read on different news sites using a Chrome extension.</p>
 <p><a href="https://github.com/conversationai/perspective-hacks/blob/master/comment_filter/README.md">Code</a>&nbsp;&nbsp;—by raisaveuc, gurmukhp, bradleyg
@@ -24,7 +24,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
     <tr valign="top">
 <td width="50%">
 <a href="">
-<img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/toxicity_timeline_500.png"></a>
+<img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/tracker.png"></a>
 <h3>Toxicity Timeline</h3>
 <p>Example of using Perspective in a chrome extension to plot toxicity over time.</p>
 <p><a href="https://github.com/conversationai/perspective-hacks/blob/master/toxicity_timeline/README.md">Code</a>—by raisaveuc, gurmukhp, bradleyg</p>
@@ -55,7 +55,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <tr valign="top">
 <td width="50%">
 <a href="">
-<img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/hottopic_500.png"></a>
+<img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/hottopics.png"></a>
 <h3>Hot Topics</h3>
 <p>Chrome extension example of using historical comment data to help identifying topics that may be heated and need extra community involvement to maintain a civil debate</p>
 <p><a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">Code</a>&nbsp;&nbsp;—by raisaveuc, gurmukhp, bradleyg
