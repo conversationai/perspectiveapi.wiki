@@ -27,7 +27,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/tracker.png"></a>
 <h3>Toxicity Timeline</h3>
 <p>Example of using Perspective in a chrome extension to plot toxicity over time.</p>
-<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/toxicity_timeline/README.md">Code</a>—by raisaveuc, gurmukhp, bradleyg</p>
+<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/toxicity_timeline/README.md">Code</a>by raisaveuc, gurmukhp, bradleyg</p>
 </td>
 <td width="50%">
 <a href="">
@@ -58,7 +58,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/hottopics.png"></a>
 <h3>Hot Topics</h3>
 <p>Chrome extension example of using historical comment data to help identifying topics that may be heated and need extra community involvement to maintain a civil debate</p>
-<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">Code</a>&nbsp;&nbsp;—by raisaveuc, gurmukhp, bradleyg
+<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">Code</a>by raisaveuc, gurmukhp, bradleyg
 </td>
 </tr>
 </table>
