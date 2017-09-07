@@ -18,7 +18,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/wikidetox.png"></a>
 <h3>WikiDetox</h3>
 <p>An early prototype of a data visualization that scores talk page edits on wikipedia to help the community identify and revert personal attacks and toxicity on the platform.</p>
-<p><a href="https://github.com/conversationai/wikidetox">Code</a>
+<p><a href="https://github.com/conversationai/wikidetox">Code</a></p>
 </td>
 </tr>
     <tr valign="top">
