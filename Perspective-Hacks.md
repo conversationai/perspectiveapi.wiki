@@ -11,7 +11,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/filterblur.png"></a>
 <h3>Comment Filter</h3>
 <p>Example of how to empower readers to choose what level of toxicity they want to read on different news sites using a Chrome extension.</p>
-<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/comment_filter/README.md">Code</a>&nbsp;by raisaveuc, gurmukhp, bradleyg
+<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/comment_filter/README.md">Code</a></p>
 </td>
 <td width="50%">
 <a href="">
