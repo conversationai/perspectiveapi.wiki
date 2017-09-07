@@ -49,7 +49,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/behave.png"></a>
 <h3>Behave!</h3>
 <p>Chrome extension that replaces toxic comments with fun emojis. Works on YouTube, Reddit, and many comment forums across the internet</p>
-<p><a href="https://github.com/ArghTeam/behave-for-chrome">Code</a>&nbsp;by Argh Team</a></p>
+<p><a href="https://github.com/ArghTeam/behave-for-chrome">Code</a></p>
 </td>
 </tr>
 <tr valign="top">
