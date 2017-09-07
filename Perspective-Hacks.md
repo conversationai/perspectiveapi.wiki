@@ -47,7 +47,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <p><a href="https://www.perspectiveapi.com/">Demo</a></p>
 </td>
 <td width="50%">
-<a href="">
+<a href="https://github.com/ArghTeam/behave-for-chrome">
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/behave.png"></a>
 <h3>Behave!</h3>
 <p>Chrome extension that replaces toxic comments with fun emojis. Works on YouTube, Reddit, and many comment forums across the internet</p>
@@ -56,7 +56,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 </tr>
 <tr valign="top">
 <td width="50%">
-<a href="">
+<a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/hottopics.png"></a>
 <h3>Hot Topics</h3>
 <p>Chrome extension example of using historical comment data to help identifying topics that may be heated and need extra community involvement to maintain a civil debate</p>
