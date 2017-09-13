@@ -2,7 +2,7 @@
 
 Welcome to the Perspective Hacks gallery where we feature novel example code of how Perspective could be used by communities to improve online conversations. Check out some cool things people have built and please add your own with links to a demo and code to build upon. Hacks can be anything, from a working tool to the seeds of an idea that you want others to build upon.
 
-Have an open source project that uses perspective? [Let us know!](https://goo.gl/forms/zTQ9JZOwCVLmedPI2)
+Have an open source project that uses Perspective? [Let us know!](https://goo.gl/forms/zTQ9JZOwCVLmedPI2)
  
 <table>
 <tr valign="top">
@@ -26,7 +26,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <a href="https://github.com/conversationai/perspective-hacks/blob/master/toxicity_timeline/README.md">
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/tracker.png"></a>
 <h3>Toxicity Timeline</h3>
-<p>Example of using Perspective in a chrome extension to plot toxicity over time.</p>
+<p>Example of plotting toxicity over time in a news article's comments section with a Chrome extension.</p>
 <p><a href="https://github.com/conversationai/perspective-hacks/blob/master/toxicity_timeline/README.md">Code</a></p>
 </td>
 <td width="50%">
@@ -59,7 +59,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/hottopics.png"></a>
 <h3>Hot Topics</h3>
-<p>Chrome extension example of using historical comment data to help identifying topics that may be heated and need extra community involvement to maintain a civil debate</p>
+<p>Chrome extension example of using historical comment data to help identify topics that may be heated and need extra community involvement to maintain a civil debate</p>
 <p><a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">Code</a></p>
 </td>
 </tr>
