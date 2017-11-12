@@ -68,7 +68,7 @@ Have an open source project that uses Perspective? [Let us know!](https://goo.gl
 <a href="https://www.drupal.org/project/perspective">
 <img width="100%" src="https://www.drupal.org/files/styles/grid-3/public/project-images/Screen%20Shot%202017-08-12%20at%205.07.40%20PM.png?itok=ME9w7GGS"></a>
 <h3>Author Perspective for Drupal</h3>
-<p>A Drupal module configured the site admin to provides feedback to authors. Developed by Justine Lejeune (Drupal user djouuuuh) and supported by <a href="https://therefore.ca">Therefore Inc.</a></p>
+<p>A Drupal module configured the site admin to provides feedback to authors. Developed by Rafael Nogueira (Drupal user rafaelferreir4) and supported by <a href="https://therefore.ca">Therefore Inc.</a></p>
 <p><a href="http://cgit.drupalcode.org/perspective">Code</a></p>
 </td>
 </tr>
