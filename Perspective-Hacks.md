@@ -38,7 +38,8 @@ Have an open source project that uses Perspective? [Let us know!](https://goo.gl
 <a href="https://github.com/conversationai/perspectiveapi-authorship-demo">Code</a></p>
 </td>
 </tr>
-    <tr valign="top">
+
+<tr valign="top">
 <td width="50%">
 <a href="https://www.perspectiveapi.com/">
 <img width="100%" src="https://github.com/conversationai/perspectiveapi/blob/master/hacks_images/checker.png"></a>
@@ -54,6 +55,7 @@ Have an open source project that uses Perspective? [Let us know!](https://goo.gl
 <p><a href="https://github.com/ArghTeam/behave-for-chrome">Code</a></p>
 </td>
 </tr>
+
 <tr valign="top">
 <td width="50%">
 <a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">
@@ -61,6 +63,13 @@ Have an open source project that uses Perspective? [Let us know!](https://goo.gl
 <h3>Hot Topics</h3>
 <p>Chrome extension example of using historical comment data to help identify topics that may be heated and need extra community involvement to maintain a civil debate</p>
 <p><a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">Code</a></p>
+</td>
+<td width="50%">
+<a href="https://www.drupal.org/project/perspective">
+<img width="100%" src="https://www.drupal.org/files/styles/grid-3/public/project-images/Screen%20Shot%202017-08-12%20at%205.07.40%20PM.png?itok=ME9w7GGS"></a>
+<h3>Author Perspective for Drupal</h3>
+<p>A Drupal module configured the site admin to provides feedback to authors. Developed by Justine Lejeune (Drupal user djouuuuh) and supported by <a href="https://therefore.ca">Therefore Inc.</a></p>
+<p><a href="http://cgit.drupalcode.org/perspective">Code</a></p>
 </td>
 </tr>
 </table>
