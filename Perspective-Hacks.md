@@ -35,7 +35,7 @@ Have an open source project that uses Perspective? [Let us know!](https://goo.gl
 <h3>Comment Slider</h3>
 <p>Example of sorting a comment stream based on the toxicity score of each comment.</p>
 <p><a href="https://www.perspectiveapi.com/">Demo</a>&nbsp;&nbsp;
-<a href="https://github.com/conversationai/perspectiveapi-authorship-demo">Code</a></p>
+<a href="https://github.com/conversationai/perspective-hacks/tree/master/view_with_slider/src/app/perspective-slider">Code</a></p>
 </td>
 </tr>
 
